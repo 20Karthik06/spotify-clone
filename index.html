@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="./assets/logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Cinzel:wght@400..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="homebar">
+            <div class="home-content">
+                <img src="./assets/logo.png" style="height:3rem; width:3rem;">
+                <div class="search-content">
+                    <i class="fa-solid fa-house " style="color: rgb(255, 255, 255); font-size: 30px; background-color: black;"></i>
+                    <input class="search-bar " type="text" placeholder="What do you want to play?">
+                </div>
+                <div class="home-options">
+                    <button class="button hide"><span>Explore Premium</span></button>
+                    <button class="button btn1"><span><i class="fa-regular fa-circle-down" style="color: rgb(255, 255, 255);"></i>Install App</span></button>
+                    <i class="fa-regular fa-bell " style="color: rgb(255, 255, 255);"></i>
+                    <i class="fa-regular fa-user "></i>
+                </div>
+            </div>
+        </div>
+        <div class="sidebar">
+            <div class="library">
+                <div class="lib">
+                    <img src="./assets/library_icon.png" alt="">
+                    <a href="#">Your Library</a>
+                </div>
+                <div class="icons">
+                    <i class="fa-solid fa-plus"></i>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+                
+            </div>
+            <section class="sec1">
+                <div>
+                    <span class="text">Create your first playlist</span>
+                    <span style="font-size: 13px;">It's easy, we'll help you</span>
+                </div>
+                <button class="button"><span>Create playlist</span></button>
+            </section>
+            <section class="sec1">
+                <div>
+                    <span class="text">Let's find some podcasts to follow</span>
+                    <span style="font-size: 13px;">We'll keep you updated on new episodes</span>
+                </div>
+                <button class="button"><span>Browse podcasts</span></button>
+            </section>
+        </div>
+        <div class="maincontent">
+            <div class="topbar">
+                <div class="terms">
+                    <span class="btn one">All</span>
+                    <span class="btn two">Music</span>
+                    <span class="btn three">Podcasts</span>
+                </div>
+            </div>
+            <div class="cards">
+                <h2 class="card-heading">Recently played</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="./assets/card1img.jpeg">
+                        <span>
+                            <p class="card-title">Top 50 - Global</p>
+                            <p class="card-text">Your daily update of the most played tracks right...</p>
+                        </span>
+                    </div>
+                </div>
+                <h2 class="card-heading">Recently played</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="./assets/card2img.jpeg">
+                        <span>
+                            <p class="card-title">Mahiye Jinna Sohna</p>
+                            <p class="card-text">Darshan Raval</p>
+                        </span>
+                    </div>
+                    <div class="card">
+                        <img src="./assets/card3img.jpeg">
+                        <span>
+                            <p class="card-title">Merey Pass Tum Ho</p>
+                            <p class="card-text">Rahat Fateh Ali Khan</p>
+                        </span>
+                    </div>
+                    <div class="card">
+                        <img src="./assets/card4img.jpeg">
+                        <span>
+                            <p class="card-title">Naa Ready(From "Leo")</p>
+                            <p class="card-text">Anirudh Ravichander</p>
+                        </span>
+                    </div>
+                </div>
+                <h2 class="card-heading">Recently played</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="./assets/card5img.jpeg">
+                        <span>
+                            <p class="card-title">Top Songs Global</p>
+                            <p class="card-text">Your daily update of the most played songs globally...</p>
+                        </span>
+                    </div>
+                    <div class="card">
+                        <img src="./assets/card6img.jpeg">
+                        <span>
+                            <p class="card-title">Top Songs India</p>
+                            <p class="card-text">Your daily update of the most played Indian songs...</p>
+                        </span>
+                    </div>
+                    <div class="card">
+                        <img src="./assets/card1img.jpeg">
+                        <span>
+                            <p class="card-title">Top 50 - Global</p>
+                            <p class="card-text">Your daily update of the most played tracks right...</p>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div>
+        <div class="musicplayer">
+            <div class="album">
+                <div class="album-card" >
+                    <img src="./assets/card7img.jpeg" class="album-img">
+                    <div class="album-info">
+                        <p class="album-title">Sanam Teri Kasam</p>
+                        <p class="album-text">Himesh Reshammiya, Ankit Tiwari </p>
+                    </div>
+                    <img src="./assets/album_icon1.png" class="heart-icon">
+                </div>
+            </div>
+            <div class="playbar">
+                <div class="music-icons">
+                    <img src="./assets/player_icon1.png" class="music-icon-img">
+                    <img src="./assets/player_icon2.png" class="music-icon-img">
+                    <img src="./assets/player_icon3.png" class="music-icon-img" style="height:2rem; width: 2rem; opacity: 1;">
+                    <img src="./assets/player_icon4.png" class="music-icon-img">
+                    <img src="./assets/player_icon5.png" class="music-icon-img">
+                </div>
+                <div class="music-playbar">
+                    <span class="st-time">00:00</span>
+                    <input type="range" min="0" max="100" step="1" class="progress-bar" >
+                    <span class="end-time">5:23</span>
+                </div>
+            </div>
+            <div class="controls">
+                <div class="control-icons">
+                    <img src="./assets/controld_icon2.png" class="icon">
+                    <img src="./assets/controls_icon3.png" class="icon" style="height:1rem; width:1rem; ">
+                    <img src="./assets/controls_icon4.png" class="icon" style="height:1rem; width:1rem; ">
+                    <img src="./assets/album_icon2.png" class="icon">
+                </div>
+                <div class="speaker">
+                    <img src="./assets/controls_icon5.png" class="speaker-icon">
+                    <input type="range" min="0" max="100" step="1" class="progress-bar">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
